@@ -1,0 +1,56 @@
+{
+  "name": "ics-design-system",
+  "version": "0.2.0",
+  "description": "ICS Design System: shadcn/ui-compatible 3-layer CSS tokens (primitives → semantic → component), React components, and an AI agent skill for Claude Code / Cursor.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css",
+    "./components.css": "./dist/components.css",
+    "./tokens/*": "./tokens/*",
+    "./skill/*": "./skill/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "bin": {
+    "ics-design-system": "bin/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "tokens",
+    "skill",
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "shadcn",
+    "react",
+    "css-variables",
+    "claude-skill",
+    "cursor-skill"
+  ],
+  "license": "UNLICENSED"
+}
