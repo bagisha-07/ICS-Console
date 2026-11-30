@@ -1,6 +1,6 @@
 # Icon list
 
-Generated from `src/components/iconCatalog.js` (v0.2.0). 46 icons, Lucide-style 24px strokes in `currentColor`.
+Generated from `src/components/iconCatalog.js` (v0.2.0). 48 icons, Lucide-style 24px strokes in `currentColor`.
 
 Usage: `<Icon name="ship" size={16} />`. To add an icon, add its path to `Icon.jsx` **and** an entry to `iconCatalog.js`. The build fails if they differ.
 
@@ -18,14 +18,16 @@ Usage: `<Icon name="ship" size={16} />`. To add an icon, add its path to `Icon.j
 - **`logout`**: Lucide `log-out`. Used in: Dropdown: Log out; Shipping Lanes: account menu
 - **`sliders`**: Lucide `sliders-vertical`. Used in: Dropdown: Settings; Sidebar component demo; Shipping Lanes: account menu
 
-## Arrows & chevrons (3)
+## Arrows & chevrons (4)
 
 - **`chevronRight`**: Lucide `chevron-right`. Used in: Breadcrumb separator; Explorer: tree caret, breadcrumbs, layer arrows
 - **`chevronDown`**: Lucide `chevron-down`. Used in: SidebarNavGroup; TopBarSelect; Dropdown trigger example; Explorer: tree caret
 - **`arrowUp`**: Lucide `arrow-up`. Used in: Card: revenue stat badge
+- **`chevronUp`**: Lucide `chevron-up`. Used in: SetupProgress: collapse button
 
-## Status & feedback (5)
+## Status & feedback (6)
 
+- **`loader`**: Lucide `loader`. Used in: TimelineMarker: in-progress step (spins)
 - **`info`**: Lucide `info`. Used in: Alert (default, info); Toast (info)
 - **`alert`**: Lucide `circle-alert`. Used in: Alert (destructive); Toast (destructive)
 - **`checkCircle`**: Lucide `circle-check`. Used in: Alert (success); Toast (success)
