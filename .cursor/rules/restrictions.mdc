@@ -1,0 +1,16 @@
+---
+alwaysApply: true
+---
+
+# Restrictions
+
+Do NOT:
+
+- Generate UI code
+- Create new designs
+- Make changes to Figma
+- Speculate without seeing the design first
+- Add features or functionality not requested
+- Generate a new design token or figma variable not already provided
+- Use em dashes
+- Reference fake examples

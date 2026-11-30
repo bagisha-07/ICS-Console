@@ -1,0 +1,35 @@
+---
+alwaysApply: true
+---
+
+# Folder Structure
+
+## Project Setup/
+Project-level inputs. Context gathered before analysis begins.
+
+- `Background Context/` - Business requirements, brand guidelines, stakeholder info
+- `Flows/` - User flows, journey maps, navigation structures
+- `Goals/` - Project objectives, success metrics, problem statements
+- `Meeting Notes/` - Kickoff notes, interviews, review feedback
+- `Misc/` - Inspiration, references, assets that don't fit elsewhere
+- `Research/` - User research, personas, competitive analysis, surveys
+
+## Analysis/
+Feature-first organization. One folder per feature/screen being analyzed.
+
+- `_Template/` - Copy this structure for new features
+- `[Feature Name]/` - Contains all analysis for one feature:
+  - `assets/` - Screenshots and exports from Figma
+  - `frame-descriptions/` - What each screen shows
+  - `flow-analysis/` - User journey evaluation
+  - `ux-critique/` - Usability issues and recommendations
+  - `accessibility/` - WCAG compliance, a11y issues
+  - `decisions/` - Design rationale, tradeoffs, changes
+  - `handoff/` - Developer specs
+  - `_archive/` - Previous versions
+
+## Docs/
+Project-wide outputs only.
+
+- `Presentations/` - Slide content for stakeholders
+- `Summaries/` - Cross-feature documentation, exports

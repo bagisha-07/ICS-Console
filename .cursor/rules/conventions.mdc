@@ -1,0 +1,17 @@
+---
+alwaysApply: false
+---
+
+# Conventions
+
+## File Naming
+
+- Use kebab-case: `checkout-flow-analysis.md`
+- Date prefix for versioned files: `2024-12-04-frame-descriptions.md`
+- When archiving, create dated subfolder: `_archive/2024-12-04/`
+
+## Writing Style
+
+- Keep language practical and brief
+- Do not use em dashes
+- Do not reference fake stories or examples that would mislead a reader

@@ -1,0 +1,12 @@
+---
+alwaysApply: false
+---
+# Figma URL Handling
+
+When a Figma URL is shared:
+
+1. Use MCP to fetch screenshot and metadata
+2. Identify feature/screen name from Figma page or frame name
+3. Create feature folder if it doesn't exist
+4. Save screenshot to `assets/`
+5. Ask user what analysis they want, or proceed with full-analysis if context is clear
