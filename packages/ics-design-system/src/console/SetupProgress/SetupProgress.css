@@ -1,0 +1,38 @@
+/* SetupProgress: reads --setup-progress-* tokens. */
+.ds-setup-progress {
+  display: flex;
+  flex-direction: column;
+  gap: var(--setup-progress-gap);
+  padding: var(--setup-progress-padding-y) var(--setup-progress-padding-x);
+  border: var(--border-width-1) solid var(--setup-progress-border);
+  border-radius: var(--setup-progress-radius);
+  background: var(--setup-progress-bg);
+  color: var(--setup-progress-fg);
+}
+.ds-setup-progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.ds-setup-progress-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: var(--setup-progress-header-gap);
+  min-width: 0;
+}
+.ds-setup-progress-title {
+  margin: 0;
+  font-size: var(--setup-progress-title-size);
+  font-weight: var(--setup-progress-title-weight);
+  line-height: var(--leading-body);
+}
+.ds-setup-progress-summary {
+  margin: 0;
+  color: var(--setup-progress-summary-fg);
+}
+.ds-setup-progress-toggle .icon {
+  transition: transform var(--motion-duration-base) var(--motion-easing-standard);
+}
+.ds-setup-progress-toggle[aria-expanded="false"] .icon { transform: rotate(180deg); }
