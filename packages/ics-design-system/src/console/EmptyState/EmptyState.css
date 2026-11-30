@@ -1,0 +1,44 @@
+/* EmptyState: reads --empty-state-* tokens. */
+.ds-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--empty-state-gap);
+  padding: var(--empty-state-padding-y) var(--empty-state-padding-x);
+  text-align: center;
+}
+.ds-empty-state-icon {
+  display: grid;
+  place-items: center;
+  width: var(--empty-state-icon-size);
+  height: var(--empty-state-icon-size);
+  border-radius: var(--radius-round);
+  background: var(--empty-state-icon-bg);
+  color: var(--empty-state-icon-fg);
+}
+.ds-empty-state-icon .icon {
+  width: var(--empty-state-icon-glyph-size);
+  height: var(--empty-state-icon-glyph-size);
+}
+.ds-empty-state-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--empty-state-text-gap);
+  max-width: var(--empty-state-text-max-width);
+}
+.ds-empty-state-title {
+  margin: 0;
+  font-size: var(--empty-state-title-size);
+  font-weight: var(--empty-state-title-weight);
+  line-height: var(--leading-body);
+}
+.ds-empty-state-description {
+  margin: 0;
+  color: var(--empty-state-description-fg);
+}
+.ds-empty-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--empty-state-actions-gap);
+}

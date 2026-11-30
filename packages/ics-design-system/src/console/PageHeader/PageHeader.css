@@ -1,0 +1,36 @@
+/* PageHeader: reads --page-header-*, --page-title-*, --page-description-*. */
+.ds-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+.ds-page-header-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--page-header-gap);
+  min-width: 0;
+}
+.ds-page-title {
+  margin: 0;
+  font-size: var(--page-title-size);
+  font-weight: var(--page-title-weight);
+  line-height: var(--page-title-leading);
+  letter-spacing: var(--letter-spacing-tight);
+}
+.ds-page-description {
+  margin: 0;
+  color: var(--page-description-fg);
+  font-size: var(--page-description-size);
+}
+.ds-page-description a {
+  color: var(--page-description-link-fg);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.ds-page-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}

@@ -1,0 +1,18 @@
+/* ConsoleTopBar: reads --console-topbar-* and --console-border. */
+.ds-console-topbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  height: var(--console-topbar-height);
+  padding: 0 var(--console-topbar-padding-right) 0 var(--console-topbar-padding-left);
+  background: var(--console-topbar-bg);
+  border-bottom: var(--border-width-1) solid var(--console-border);
+}
+.ds-console-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--console-topbar-actions-gap);
+  min-width: 0;
+}

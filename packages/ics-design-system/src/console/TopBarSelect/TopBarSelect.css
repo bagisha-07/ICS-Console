@@ -1,0 +1,46 @@
+/* TopBarSelect: reads --topbar-select-* tokens. */
+.ds-topbar-select {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--topbar-select-gap);
+  height: var(--topbar-select-height);
+  max-width: 100%;
+  padding: 0 var(--topbar-select-padding-x);
+  border: var(--border-width-1) solid var(--topbar-select-border);
+  border-radius: var(--topbar-select-radius);
+  background: var(--topbar-select-bg);
+  color: var(--topbar-select-fg);
+  font: inherit;
+  font-size: var(--topbar-select-font-size);
+  white-space: nowrap;
+}
+.ds-topbar-select--button {
+  cursor: pointer;
+  transition: background var(--motion-duration-base) var(--motion-easing-standard);
+}
+.ds-topbar-select--button:hover,
+.ds-topbar-select--button[aria-expanded="true"] { background: var(--topbar-select-bg-hover); }
+.ds-topbar-select-icon {
+  flex: none;
+  width: var(--topbar-select-icon-size);
+  height: var(--topbar-select-icon-size);
+}
+.ds-topbar-select-value { overflow: hidden; text-overflow: ellipsis; }
+.ds-topbar-select-chevron { margin-left: var(--space-1); }
+.ds-topbar-select-action {
+  display: grid;
+  place-items: center;
+  margin-left: var(--space-3);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.ds-topbar-select-action:hover { color: var(--foreground); }
+.ds-topbar-select--button:focus-visible,
+.ds-topbar-select-action:focus-visible {
+  outline: none;
+  border-radius: var(--radius-control);
+  box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+}

@@ -1,0 +1,37 @@
+/* SidebarNavItem: reads --nav-item-* tokens. */
+.ds-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--nav-item-gap);
+  min-height: var(--nav-item-height);
+  padding: 0 var(--nav-item-padding-x);
+  border-radius: var(--nav-item-radius);
+  color: var(--nav-item-fg);
+  font-size: var(--nav-item-font-size);
+  text-decoration: none;
+  transition: background var(--motion-duration-micro) var(--motion-easing-standard);
+}
+.ds-nav-item .icon { flex: none; }
+.ds-nav-item-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-nav-item:hover { background: var(--nav-item-bg-hover); }
+.ds-nav-item[aria-current="page"] {
+  background: var(--nav-item-bg-active);
+  color: var(--nav-item-fg-active);
+  font-weight: var(--nav-item-weight-active);
+}
+.ds-nav-item[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: var(--nav-item-indicator-width);
+  height: var(--nav-item-indicator-height);
+  border-radius: var(--radius-round);
+  background: var(--nav-item-indicator-color);
+  transform: translateY(-50%);
+}
+.ds-nav-item:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+}

@@ -1,0 +1,11 @@
+/* BreadcrumbBar: reads --console-crumbbar-* and --console-border. */
+.ds-console-crumbbar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: var(--console-crumbbar-gap);
+  height: var(--console-crumbbar-height);
+  padding: 0 var(--console-crumbbar-padding-right) 0 var(--console-crumbbar-padding-left);
+  background: var(--console-crumbbar-bg);
+  border-bottom: var(--border-width-1) solid var(--console-border);
+}

@@ -1,0 +1,41 @@
+/* SidebarNavGroup: reads --nav-item-* (header metrics) and --nav-group-* tokens. */
+.ds-nav-group {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--space-1);
+}
+.ds-nav-group-header {
+  display: flex;
+  align-items: center;
+  gap: var(--nav-item-gap);
+  width: 100%;
+  min-height: var(--nav-item-height);
+  padding: 0 var(--nav-item-padding-x);
+  border: 0;
+  border-radius: var(--nav-item-radius);
+  background: transparent;
+  color: var(--nav-item-fg);
+  font: inherit;
+  font-size: var(--nav-item-font-size);
+  text-align: left;
+  cursor: pointer;
+}
+.ds-nav-group-header:hover { background: var(--nav-item-bg-hover); }
+.ds-nav-group-header:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--focus-ring-width) var(--focus-ring-color);
+}
+.ds-nav-group-label { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ds-nav-group-chevron {
+  flex: none;
+  transition: transform var(--motion-duration-base) var(--motion-easing-standard);
+}
+.ds-nav-group-header[aria-expanded="false"] .ds-nav-group-chevron { transform: rotate(-90deg); }
+.ds-nav-group-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nav-list-gap);
+  margin-left: var(--nav-group-indent);
+  padding: var(--space-0-5) 0 var(--space-0-5) var(--nav-group-guide-padding);
+  border-left: var(--border-width-1) solid var(--nav-group-guide-color);
+}

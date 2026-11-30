@@ -1,0 +1,29 @@
+/* ConsoleLayout: reads --console-* tokens only. */
+.ds-console {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--console-main-bg);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+}
+.ds-console-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+.ds-console-main {
+  flex: 1;
+  min-width: 0;
+  overflow: auto;
+  padding: var(--console-main-padding);
+  background: var(--console-main-bg);
+}
+.ds-console-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--console-content-gap);
+}
