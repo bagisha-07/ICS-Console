@@ -197,7 +197,9 @@ a { color: inherit; }
 .example-preview--stack > .table-toolbar,
 .example-preview--stack > .ds-separator,
 .example-preview--stack > .type-row,
-.example-preview--stack > .setting-row { align-self: stretch; }
+.example-preview--stack > .setting-row,
+.example-preview--stack > .ds-timeline,
+.example-preview--stack > .ds-setup-progress { align-self: stretch; }
 .example-preview--center { justify-content: center; }
 
 .type-row { display: grid; grid-template-columns: 160px 1fr; gap: var(--space-4); align-items: baseline; }
@@ -466,3 +468,7 @@ a { color: inherit; }
   .icon-name { grid-column: 2; }
   .icon-used { grid-column: 2; grid-row: 2; font-size: var(--text-caption); }
 }
+
+/* ---------- Timeline marker demo ---------- */
+.marker-demo { display: inline-flex; flex-direction: column; align-items: center; gap: var(--space-2); min-width: 88px; }
+.marker-demo code { color: var(--muted-foreground); font-size: var(--text-caption); }

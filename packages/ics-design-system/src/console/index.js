@@ -11,3 +11,4 @@ export { SidebarNavItem } from "./SidebarNavItem/SidebarNavItem.jsx";
 export { SidebarNavGroup } from "./SidebarNavGroup/SidebarNavGroup.jsx";
 export { PageHeader } from "./PageHeader/PageHeader.jsx";
 export { EmptyState } from "./EmptyState/EmptyState.jsx";
+export { SetupProgress } from "./SetupProgress/SetupProgress.jsx";

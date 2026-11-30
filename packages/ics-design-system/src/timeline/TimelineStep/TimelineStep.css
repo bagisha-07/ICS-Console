@@ -1,0 +1,35 @@
+/* TimelineStep: reads --timeline-step-*, --timeline-connector-*, --timeline-title-*, --timeline-detail-*. */
+.ds-timeline-step {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--timeline-step-gap);
+  text-align: center;
+}
+.ds-timeline-step-track {
+  display: flex;
+  align-items: center;
+  gap: var(--timeline-connector-gap);
+  align-self: stretch;
+}
+.ds-timeline-connector {
+  flex: 1;
+  height: var(--timeline-connector-thickness);
+  background: var(--timeline-connector-color);
+}
+.ds-timeline-connector[data-hidden] { visibility: hidden; }
+.ds-timeline-step-title {
+  color: var(--timeline-title-fg);
+  font-size: var(--timeline-title-size);
+  font-weight: var(--timeline-title-weight);
+  line-height: var(--leading-body);
+}
+.ds-timeline-step[data-status="upcoming"] .ds-timeline-step-title { color: var(--timeline-title-fg-upcoming); }
+.ds-timeline-step-detail {
+  max-width: var(--timeline-detail-max-width);
+  color: var(--timeline-detail-fg);
+  font-size: var(--timeline-detail-size);
+  line-height: var(--line-height-snug);
+}

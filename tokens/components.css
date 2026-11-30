@@ -343,4 +343,45 @@
   --empty-state-title-weight:     var(--weight-label);
   --empty-state-description-fg:   var(--muted-foreground);
   --empty-state-actions-gap:      var(--space-3);
+
+  /* ---------- Timeline marker ---------- */
+  --timeline-marker-size:         var(--size-6);
+  --timeline-marker-icon-size:    0.875rem;
+  --timeline-marker-font-size:    var(--text-caption);
+  --timeline-marker-font-weight:  var(--weight-label);
+  --timeline-marker-bg:           var(--background);
+  --timeline-marker-fg:           var(--muted-foreground);
+  --timeline-marker-border:       var(--border);
+  --timeline-marker-complete-bg:  var(--success);
+  --timeline-marker-complete-fg:  var(--success-foreground);
+  --timeline-marker-current-bg:   var(--primary);
+  --timeline-marker-current-fg:   var(--primary-foreground);
+  --timeline-marker-progress-fg:  var(--foreground);
+  --timeline-marker-spin-duration: 1s;
+
+  /* ---------- Timeline step ---------- */
+  --timeline-step-gap:            var(--space-2);
+  --timeline-connector-color:     var(--border);
+  --timeline-connector-thickness: var(--border-width-1);
+  --timeline-connector-gap:       var(--space-2);
+  --timeline-title-size:          var(--text-body);
+  --timeline-title-weight:        var(--weight-label);
+  --timeline-title-fg:            var(--foreground);
+  --timeline-title-fg-upcoming:   var(--muted-foreground);
+  --timeline-detail-size:         var(--text-caption);
+  --timeline-detail-fg:           var(--muted-foreground);
+  --timeline-detail-max-width:    12.5rem;
+
+  /* ---------- Setup progress ---------- */
+  --setup-progress-padding-y:     var(--space-4);
+  --setup-progress-padding-x:     var(--space-5);
+  --setup-progress-gap:           var(--space-6);
+  --setup-progress-radius:        var(--card-radius);
+  --setup-progress-bg:            var(--card);
+  --setup-progress-fg:            var(--card-foreground);
+  --setup-progress-border:        var(--border);
+  --setup-progress-header-gap:    var(--space-3);
+  --setup-progress-title-size:    var(--text-body);
+  --setup-progress-title-weight:  var(--weight-label);
+  --setup-progress-summary-fg:    var(--muted-foreground);
 }

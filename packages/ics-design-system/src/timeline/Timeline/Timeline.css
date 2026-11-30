@@ -1,0 +1,8 @@
+/* Timeline: layout only; steps and markers style themselves. */
+.ds-timeline {
+  display: flex;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

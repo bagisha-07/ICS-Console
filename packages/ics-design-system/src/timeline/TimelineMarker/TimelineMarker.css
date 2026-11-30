@@ -1,0 +1,49 @@
+/* TimelineMarker: reads --timeline-marker-* tokens. */
+.ds-timeline-marker {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: var(--timeline-marker-size);
+  height: var(--timeline-marker-size);
+  border: var(--border-width-1) solid var(--timeline-marker-border);
+  border-radius: var(--radius-round);
+  background: var(--timeline-marker-bg);
+  color: var(--timeline-marker-fg);
+  font-size: var(--timeline-marker-font-size);
+  font-weight: var(--timeline-marker-font-weight);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.ds-timeline-marker .icon {
+  width: var(--timeline-marker-icon-size);
+  height: var(--timeline-marker-icon-size);
+}
+.ds-timeline-marker[data-status="complete"] {
+  border-color: var(--timeline-marker-complete-bg);
+  background: var(--timeline-marker-complete-bg);
+  color: var(--timeline-marker-complete-fg);
+}
+.ds-timeline-marker[data-status="current"] {
+  border-color: var(--timeline-marker-current-bg);
+  background: var(--timeline-marker-current-bg);
+  color: var(--timeline-marker-current-fg);
+}
+.ds-timeline-marker[data-status="in-progress"] { color: var(--timeline-marker-progress-fg); }
+.ds-timeline-marker[data-status="in-progress"] .icon {
+  animation: ds-timeline-spin var(--timeline-marker-spin-duration) linear infinite;
+}
+@keyframes ds-timeline-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .ds-timeline-marker[data-status="in-progress"] .icon { animation: none; }
+}
+
+/* Status text for screen readers only. */
+.ds-timeline-marker-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

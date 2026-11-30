@@ -219,6 +219,33 @@ Tokens: `--topbar-select-*`
 ### EmptyState
 `icon` (name or node), `title`, `description`, `actions`, `headingLevel` (default 2). Usually placed in `<Card flush>`. Tokens: `--empty-state-*`
 
+### SetupProgress
+Collapsible "finish setting up" card: `title`, `summary`, `steps` (as for `Timeline`), `defaultOpen` (default true) and `label`. The chevron button sets `aria-expanded` and hides or shows the timeline. From Figma `ICS_1.04 › Shipping Lane › "Setup"` (node `4837:46621`). Tokens: `--setup-progress-*`
+```jsx
+<SetupProgress title="Finish setting up this lane" summary="2 of 5 done. Deploy a version turns on after the last step." steps={steps} />
+```
+
+---
+
+## Timeline
+
+Each lives in `src/timeline/<Name>/` with its own `.css`. The tree is `Timeline → TimelineStep → TimelineMarker`.
+
+### Timeline
+`steps: [{ id?, title, detail?, status }]` and `label` (the list's aria-label). Renders an `<ol>` of equal-width steps joined by connector lines. The first and last outer connectors are hidden so the markers stay centered.
+
+### TimelineStep
+`index`, `title`, `detail`, `status`, `isFirst`, `isLast`. Gets `aria-current="step"` when `status="current"`. An upcoming step's title is muted. Tokens: `--timeline-step-*`, `--timeline-connector-*`, `--timeline-title-*`, `--timeline-detail-*`
+
+### TimelineMarker
+`status` (`"complete" | "in-progress" | "current" | "upcoming"`, all listed in `TIMELINE_STATUSES`) and `index`:
+- **complete:** green circle with a check.
+- **in-progress:** outlined circle with a spinning loader. The spin stops when the user prefers reduced motion.
+- **current:** primary-colored circle showing the number.
+- **upcoming:** outlined circle with a muted number.
+
+Each marker carries a visually hidden status label for screen readers. Tokens: `--timeline-marker-*`
+
 ---
 
 ## Class-only patterns

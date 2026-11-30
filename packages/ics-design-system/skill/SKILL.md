@@ -89,7 +89,8 @@ Everything is exported from `ics-design-system`. Props and examples are in `refe
 - **Atoms:** `Button` (variants `default | secondary | destructive | outline | ghost | link`, sizes `sm | md | lg | icon`), `Input` (`invalid`), `Textarea`, `Label`, `Checkbox`, `Radio`, `Switch`, `Badge` (`default | secondary | destructive | outline | success | warning`), `Avatar`, `Separator`, `Skeleton`, `Progress`, `Tooltip`, `Icon`
 - **Molecules:** `FormField`, `Alert` (`default | info | success | warning | destructive`), `Tabs`, `DropdownMenu`, `Popover`
 - **Components:** `Card`, `Dialog`, `Sheet`, `ToastProvider` + `useToast()`
-- **Console blocks** (Figma "Console Template"; each one has its own folder and CSS file): `ConsoleLayout`, `ConsoleTopBar`, `BrandLogo`, `TopBarSelect`, `BreadcrumbBar`, `Breadcrumb`, `SidebarNav`, `SidebarNavGroup`, `SidebarNavItem`, `PageHeader`, `EmptyState`
+- **Console blocks** (Figma "Console Template"; each one has its own folder and CSS file): `ConsoleLayout`, `ConsoleTopBar`, `BrandLogo`, `TopBarSelect`, `BreadcrumbBar`, `Breadcrumb`, `SidebarNav`, `SidebarNavGroup`, `SidebarNavItem`, `PageHeader`, `EmptyState`, `SetupProgress`
+- **Timeline** (stepper; each one has its own folder and CSS file): `Timeline` → `TimelineStep` → `TimelineMarker`
 - **Class-only patterns** (no React wrapper, just markup with the classes): data table `.ds-table-wrap > table.ds-table`, app sidebar `.ds-sidebar` / `.ds-sidebar-item`, avatar stack `.ds-avatar-group`
 
 Before writing new markup, compose from these. For example, a search bar is `Input` with an `Icon` plus a `Button`, and a settings screen is `Tabs`, then `Card`, then `FormField` and `Switch` rows.

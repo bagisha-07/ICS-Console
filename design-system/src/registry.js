@@ -3,6 +3,7 @@ import * as M from "./pages/molecules.jsx";
 import * as O from "./pages/organisms.jsx";
 import * as S from "./pages/screens.jsx";
 import { IconsPage } from "./pages/icons.jsx";
+import * as T from "./pages/timeline.jsx";
 
 export const FOUNDATIONS = [
   {
@@ -36,6 +37,7 @@ export const ATOMS = [
   atom("skeleton", "Skeleton", A.SkeletonPage, ["--skeleton-"], "Loading placeholder that mirrors the final layout."),
   atom("progress", "Progress", A.ProgressPage, ["--progress-"], "Shows completion of a task."),
   atom("tooltip", "Tooltip", A.TooltipPage, ["--tooltip-"], "Short hint shown on hover or keyboard focus."),
+  atom("timeline-marker", "Timeline Marker", T.TimelineMarkerPage, ["--timeline-marker-"], "Step circle in four statuses: complete, in progress (spins), current, upcoming."),
 ];
 
 export const MOLECULES = [
@@ -46,6 +48,7 @@ export const MOLECULES = [
   molecule("tabs", "Tabs", M.TabsPage, ["--tabs-"], "Switch between related panels of content."),
   molecule("dropdown-menu", "Dropdown & Popover", M.DropdownPage, ["--popover-", "--menu-"], "Floating menu with shortcuts, separators and destructive items, plus a popover panel."),
   molecule("toast", "Toast", M.ToastPage, ["--toast-"], "Transient notification stacked in the corner."),
+  molecule("timeline", "Timeline", T.TimelinePage, ["--timeline-"], "Horizontal stepper: markers joined by connectors, with a title and optional detail per step."),
   molecule("user-chip", "User Row & Avatar Group", M.UserChipPage, ["--avatar-"], "Avatar combined with text, badges and overlapping groups."),
 ];
 
@@ -56,6 +59,7 @@ export const ORGANISMS = [
   organism("data-table", "Data Table", O.TablePage, ["--table-"], "Tabular data with row selection, status badges and row actions."),
   organism("sidebar", "Sidebar", O.SidebarPage, ["--sidebar-"], "Collapsible app navigation with groups, badges and a user footer."),
   organism("sign-in", "Sign-in Form", O.SignInPage, ["--card-", "--input-", "--button-"], "Authentication card composed from fields, checkbox and buttons."),
+  organism("setup-progress", "Setup Progress", T.SetupProgressPage, ["--setup-progress-", "--timeline-"], "Collapsible “finish setting up” card with a Timeline. From Figma ICS_1.04 › Shipping Lane › “Setup”."),
   organism("settings", "Settings Page", O.SettingsPage, ["--tabs-", "--card-", "--switch-"], "Tabs + cards + form rows composed into a settings screen."),
 ];
 
