@@ -35,8 +35,10 @@ export const ICON_CATALOG = [
   { name: "chevronRight", lucide: "chevron-right", category: "Arrows & chevrons", usedIn: ["Breadcrumb separator", "Explorer: tree caret, breadcrumbs, layer arrows"] },
   { name: "chevronDown", lucide: "chevron-down", category: "Arrows & chevrons", usedIn: ["SidebarNavGroup", "TopBarSelect", "Dropdown trigger example", "Explorer: tree caret"] },
   { name: "arrowUp", lucide: "arrow-up", category: "Arrows & chevrons", usedIn: ["Card: revenue stat badge"] },
+  { name: "chevronUp", lucide: "chevron-up", category: "Arrows & chevrons", usedIn: ["SetupProgress: collapse button"] },
 
   // Status & feedback
+  { name: "loader", lucide: "loader", category: "Status & feedback", usedIn: ["TimelineMarker: in-progress step (spins)"] },
   { name: "info", lucide: "info", category: "Status & feedback", usedIn: ["Alert (default, info)", "Toast (info)"] },
   { name: "alert", lucide: "circle-alert", category: "Status & feedback", usedIn: ["Alert (destructive)", "Toast (destructive)"] },
   { name: "checkCircle", lucide: "circle-check", category: "Status & feedback", usedIn: ["Alert (success)", "Toast (success)"] },
