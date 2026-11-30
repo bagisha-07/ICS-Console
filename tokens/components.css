@@ -1,0 +1,346 @@
+/* ==========================================================================
+   LAYER 3 — COMPONENT TOKENS
+   Per-component decisions for shadcn/ui components. Colors, typography,
+   elevation and motion reference ONLY semantic tokens, so theme switching
+   flows through automatically. Theme-independent dimensional scales
+   (--space-*, --size-*, --z-*, --border-width-*) may be used directly.
+   Naming: --{component}-{variant?}-{property}-{state?}
+   Requires: primitives.css, semantic.css
+   Declared on the dark selectors too: var() resolves where a property is
+   declared, so without this, .dark subtrees would inherit light values.
+   ========================================================================== */
+
+:root,
+.dark,
+[data-theme="dark"] {
+  /* ---------- Button ---------- */
+  --button-radius:            calc(var(--radius) - 2px);
+  --button-font-size:         var(--text-body);
+  --button-font-weight:       var(--weight-label);
+  --button-gap:               var(--spacing-inline-sm);
+  --button-transition:        all var(--motion-duration-base) var(--motion-easing-standard);
+  --button-disabled-opacity:  var(--disabled-opacity);
+
+  --button-height-sm:         var(--size-8);
+  --button-height-md:         var(--size-9);
+  --button-height-lg:         var(--size-10);
+  --button-padding-x-sm:      var(--space-3);
+  --button-padding-x-md:      var(--space-4);
+  --button-padding-x-lg:      var(--space-6);
+  --button-icon-size:         var(--size-4);
+
+  --button-default-bg:        var(--primary);
+  --button-default-bg-hover:  var(--primary-hover);
+  --button-default-fg:        var(--primary-foreground);
+
+  --button-secondary-bg:       var(--secondary);
+  --button-secondary-bg-hover: var(--secondary-hover);
+  --button-secondary-fg:       var(--secondary-foreground);
+
+  --button-destructive-bg:       var(--destructive);
+  --button-destructive-bg-hover: var(--destructive-hover);
+  --button-destructive-fg:       var(--destructive-foreground);
+
+  --button-outline-bg:        var(--background);
+  --button-outline-bg-hover:  var(--accent);
+  --button-outline-fg:        var(--foreground);
+  --button-outline-border:    var(--border);
+
+  --button-ghost-bg-hover:    var(--accent);
+  --button-ghost-fg:          var(--foreground);
+  --button-ghost-fg-hover:    var(--accent-foreground);
+
+  --button-link-fg:           var(--primary);
+
+  /* ---------- Input / Textarea / Select trigger ---------- */
+  --input-height:             var(--size-9);
+  --input-radius:             calc(var(--radius) - 2px);
+  --input-padding-x:          var(--space-3);
+  --input-padding-y:          var(--space-1);
+  --input-font-size:          var(--text-body);
+  --input-bg:                 transparent;
+  --input-fg:                 var(--foreground);
+  --input-placeholder:        var(--muted-foreground);
+  --input-border:             var(--input);
+  --input-border-focus:       var(--ring);
+  --input-border-invalid:     var(--destructive);
+  --input-ring-focus:         var(--focus-ring-color);
+  --input-ring-width:         var(--focus-ring-width);
+  --input-shadow:             var(--elevation-raised);
+  --input-disabled-opacity:   var(--disabled-opacity);
+  --textarea-min-height:      var(--space-16);
+
+  /* ---------- Label ---------- */
+  --label-font-size:          var(--text-body);
+  --label-font-weight:        var(--weight-label);
+  --label-fg:                 var(--foreground);
+
+  /* ---------- Checkbox / Radio / Switch ---------- */
+  --checkbox-size:            var(--size-4);
+  --checkbox-radius:          var(--radius-control);
+  --checkbox-border:          var(--input);
+  --checkbox-bg-checked:      var(--primary);
+  --checkbox-fg-checked:      var(--primary-foreground);
+
+  --radio-size:               var(--size-4);
+  --radio-indicator-color:    var(--primary);
+
+  --switch-track-width:       var(--size-8);
+  --switch-track-height:      1.15rem;
+  --switch-track-bg:          var(--input);
+  --switch-track-bg-checked:  var(--primary);
+  --switch-thumb-size:        var(--size-4);
+  --switch-thumb-bg:          var(--background);
+
+  /* ---------- Card ---------- */
+  --card-bg:                  var(--card);
+  --card-fg:                  var(--card-foreground);
+  --card-border:              var(--border);
+  --card-radius:              calc(var(--radius) + 4px);
+  --card-padding:             var(--space-6);
+  --card-gap:                 var(--spacing-stack-lg);
+  --card-shadow:              var(--elevation-raised);
+  --card-title-size:          var(--font-size-base);
+  --card-title-weight:        var(--weight-heading);
+  --card-description-fg:      var(--muted-foreground);
+  --card-description-size:    var(--text-body);
+
+  /* ---------- Badge ---------- */
+  --badge-radius:             var(--radius-pill);
+  --badge-padding-x:          var(--space-2);
+  --badge-padding-y:          var(--space-0-5);
+  --badge-font-size:          var(--text-caption);
+  --badge-font-weight:        var(--weight-label);
+  --badge-default-bg:         var(--primary);
+  --badge-default-fg:         var(--primary-foreground);
+  --badge-secondary-bg:       var(--secondary);
+  --badge-secondary-fg:       var(--secondary-foreground);
+  --badge-destructive-bg:     var(--destructive);
+  --badge-destructive-fg:     var(--destructive-foreground);
+  --badge-outline-border:     var(--border);
+  --badge-outline-fg:         var(--foreground);
+  --badge-success-bg:         var(--success-subtle);
+  --badge-success-fg:         var(--success-text);
+  --badge-warning-bg:         var(--warning-subtle);
+  --badge-warning-fg:         var(--warning-text);
+
+  /* ---------- Alert ---------- */
+  --alert-radius:             var(--radius);
+  --alert-padding-x:          var(--space-4);
+  --alert-padding-y:          var(--space-3);
+  --alert-border:             var(--border);
+  --alert-bg:                 var(--card);
+  --alert-fg:                 var(--card-foreground);
+  --alert-description-fg:     var(--muted-foreground);
+  --alert-destructive-fg:     var(--destructive);
+  --alert-destructive-bg:     var(--destructive-subtle);
+  --alert-success-fg:         var(--success-text);
+  --alert-success-bg:         var(--success-subtle);
+  --alert-warning-fg:         var(--warning-text);
+  --alert-warning-bg:         var(--warning-subtle);
+  --alert-info-fg:            var(--info);
+  --alert-info-bg:            var(--info-subtle);
+
+  /* ---------- Dialog / Alert Dialog / Sheet ---------- */
+  --dialog-overlay-bg:        var(--overlay);
+  --dialog-bg:                var(--background);
+  --dialog-fg:                var(--foreground);
+  --dialog-border:            var(--border);
+  --dialog-radius:            var(--radius);
+  --dialog-padding:           var(--space-6);
+  --dialog-gap:               var(--spacing-stack-md);
+  --dialog-max-width:         32rem;
+  --dialog-shadow:            var(--elevation-overlay);
+  --dialog-z:                 var(--z-modal);
+  --dialog-title-size:        var(--text-heading-sm);
+  --dialog-title-weight:      var(--weight-heading);
+  --dialog-description-fg:    var(--muted-foreground);
+  --dialog-enter-duration:    var(--motion-duration-enter);
+  --dialog-enter-easing:      var(--motion-easing-enter);
+
+  --sheet-width:              24rem;
+  --sheet-bg:                 var(--background);
+  --sheet-border:             var(--border);
+  --sheet-shadow:             var(--elevation-overlay);
+
+  /* ---------- Popover / Dropdown menu / Select content ---------- */
+  --popover-bg:               var(--popover);
+  --popover-fg:               var(--popover-foreground);
+  --popover-border:           var(--border);
+  --popover-radius:           calc(var(--radius) - 2px);
+  --popover-padding:          var(--space-1);
+  --popover-shadow:           var(--elevation-floating);
+  --popover-z:                var(--z-popover);
+
+  --menu-item-height:         var(--size-8);
+  --menu-item-padding-x:      var(--space-2);
+  --menu-item-radius:         var(--radius-control);
+  --menu-item-font-size:      var(--text-body);
+  --menu-item-bg-hover:       var(--accent);
+  --menu-item-fg-hover:       var(--accent-foreground);
+  --menu-item-destructive-fg: var(--destructive);
+  --menu-separator:           var(--border);
+  --menu-shortcut-fg:         var(--muted-foreground);
+
+  /* ---------- Tooltip ---------- */
+  --tooltip-bg:               var(--foreground);
+  --tooltip-fg:               var(--background);
+  --tooltip-radius:           var(--radius-pill);
+  --tooltip-padding-x:        var(--space-3);
+  --tooltip-padding-y:        var(--space-1-5);
+  --tooltip-font-size:        var(--text-caption);
+  --tooltip-z:                var(--z-tooltip);
+
+  /* ---------- Tabs ---------- */
+  --tabs-list-bg:             var(--muted);
+  --tabs-list-fg:             var(--muted-foreground);
+  --tabs-list-radius:         var(--radius);
+  --tabs-list-padding:        3px;
+  --tabs-list-height:         var(--size-9);
+  --tabs-trigger-radius:      calc(var(--radius) - 2px);
+  --tabs-trigger-bg-active:   var(--background);
+  --tabs-trigger-fg-active:   var(--foreground);
+  --tabs-trigger-shadow-active: var(--elevation-raised);
+  --tabs-trigger-font-weight: var(--weight-label);
+
+  /* ---------- Table ---------- */
+  --table-header-fg:          var(--muted-foreground);
+  --table-header-font-weight: var(--weight-label);
+  --table-cell-padding-x:     var(--space-2);
+  --table-cell-padding-y:     var(--space-2);
+  --table-row-height:         var(--size-10);
+  --table-row-border:         var(--border);
+  --table-row-bg-hover:       color-mix(in oklch, var(--muted) 50%, transparent);
+  --table-row-bg-selected:    var(--muted);
+  --table-caption-fg:         var(--muted-foreground);
+
+  /* ---------- Avatar ---------- */
+  --avatar-size-sm:           var(--size-6);
+  --avatar-size-md:           var(--size-8);
+  --avatar-size-lg:           var(--size-10);
+  --avatar-radius:            var(--radius-round);
+  --avatar-fallback-bg:       var(--muted);
+  --avatar-fallback-fg:       var(--muted-foreground);
+
+  /* ---------- Separator ---------- */
+  --separator-color:          var(--border);
+  --separator-thickness:      var(--border-width-1);
+
+  /* ---------- Skeleton / Progress ---------- */
+  --skeleton-bg:              var(--accent);
+  --skeleton-radius:          var(--radius-pill);
+  --progress-track-bg:        color-mix(in oklch, var(--primary) 20%, transparent);
+  --progress-indicator-bg:    var(--primary);
+  --progress-height:          var(--space-2);
+  --progress-radius:          var(--radius-round);
+
+  /* ---------- Toast (Sonner) ---------- */
+  --toast-bg:                 var(--popover);
+  --toast-fg:                 var(--popover-foreground);
+  --toast-border:             var(--border);
+  --toast-radius:             var(--radius);
+  --toast-shadow:             var(--elevation-floating);
+  --toast-z:                  var(--z-toast);
+
+  /* ---------- Sidebar ---------- */
+  --sidebar-width:            16rem;
+  --sidebar-width-collapsed:  3rem;
+  --sidebar-item-height:      var(--size-8);
+  --sidebar-item-radius:      calc(var(--radius) - 2px);
+  --sidebar-item-bg-hover:    var(--sidebar-accent);
+  --sidebar-item-fg-hover:    var(--sidebar-accent-foreground);
+  --sidebar-item-bg-active:   var(--sidebar-accent);
+  --sidebar-group-label-fg:   color-mix(in oklch, var(--sidebar-foreground) 70%, transparent);
+
+  /* ---------- Console layout (Figma "Console Template") ---------- */
+  --console-topbar-height:        var(--size-12);
+  --console-topbar-bg:            var(--background);
+  --console-topbar-padding-left:  var(--space-6);
+  --console-topbar-padding-right: var(--space-8);
+  --console-topbar-actions-gap:   var(--space-3);
+  --console-crumbbar-height:      var(--size-10);
+  --console-crumbbar-bg:          var(--background);
+  --console-crumbbar-padding-left:  var(--space-3);
+  --console-crumbbar-padding-right: var(--space-4);
+  --console-crumbbar-gap:         var(--space-2);
+  --console-border:               var(--border);
+  --console-sidebar-width:        15rem;
+  --console-main-bg:              var(--muted);
+  --console-main-padding:         var(--space-6);
+  --console-content-gap:          var(--space-6);
+
+  /* ---------- Brand logo ---------- */
+  --brand-logo-gap:               var(--space-1);
+  --brand-logo-mark-height:       var(--size-6);
+  --brand-logo-font-size:         var(--text-caption);
+  --brand-logo-font-weight:       var(--font-weight-bold);
+  --brand-logo-fg:                var(--foreground);
+
+  /* ---------- Top bar select ---------- */
+  --topbar-select-height:         1.75rem;
+  --topbar-select-padding-x:      var(--space-2);
+  --topbar-select-gap:            var(--space-1);
+  --topbar-select-radius:         var(--radius);
+  --topbar-select-border:         var(--border);
+  --topbar-select-bg:             var(--background);
+  --topbar-select-bg-hover:       var(--accent);
+  --topbar-select-fg:             var(--muted-foreground);
+  --topbar-select-font-size:      var(--text-body);
+  --topbar-select-icon-size:      var(--size-4);
+
+  /* ---------- Breadcrumb ---------- */
+  --breadcrumb-gap:               var(--space-1);
+  --breadcrumb-font-size:         var(--text-body);
+  --breadcrumb-fg:                var(--muted-foreground);
+  --breadcrumb-fg-hover:          var(--foreground);
+  --breadcrumb-fg-current:        var(--foreground);
+  --breadcrumb-separator-size:    0.875rem;
+
+  /* ---------- Sidebar nav (console) ---------- */
+  --nav-list-gap:                 var(--space-1);
+  --nav-list-padding-y:           var(--space-2);
+  --nav-list-padding-left:        var(--space-2);
+  --nav-item-height:              var(--size-8);
+  --nav-item-gap:                 var(--space-2);
+  --nav-item-padding-x:           var(--space-2);
+  --nav-item-radius:              var(--radius);
+  --nav-item-font-size:           var(--text-body);
+  --nav-item-fg:                  var(--sidebar-foreground);
+  --nav-item-bg-hover:            var(--sidebar-accent);
+  --nav-item-bg-active:           var(--accent);
+  --nav-item-fg-active:           var(--foreground);
+  --nav-item-weight-active:       var(--weight-heading);
+  --nav-item-indicator-color:     var(--sidebar-primary);
+  --nav-item-indicator-width:     3px;
+  --nav-item-indicator-height:    1.125rem;
+  --nav-group-indent:             0.875rem;
+  --nav-group-guide-padding:      var(--space-2-5);
+  --nav-group-guide-color:        var(--sidebar-border);
+  --nav-footer-padding-x:         var(--space-4);
+  --nav-footer-fg:                var(--muted-foreground);
+  --nav-footer-font-size:         var(--text-caption);
+
+  /* ---------- Page header ---------- */
+  --page-header-gap:              var(--space-2);
+  --page-title-size:              var(--text-heading-md);
+  --page-title-weight:            var(--weight-label);
+  --page-title-leading:           var(--leading-heading);
+  --page-description-size:        var(--text-body);
+  --page-description-fg:          var(--muted-foreground);
+  --page-description-link-fg:     var(--foreground);
+
+  /* ---------- Empty state ---------- */
+  --empty-state-padding-y:        var(--space-8);
+  --empty-state-padding-x:        var(--space-4);
+  --empty-state-gap:              var(--space-4);
+  --empty-state-icon-size:        var(--size-11);
+  --empty-state-icon-glyph-size:  var(--size-5);
+  --empty-state-icon-bg:          var(--muted);
+  --empty-state-icon-fg:          var(--foreground);
+  --empty-state-text-gap:         var(--space-2);
+  --empty-state-text-max-width:   23.75rem;
+  --empty-state-title-size:       var(--text-body-lg);
+  --empty-state-title-weight:     var(--weight-label);
+  --empty-state-description-fg:   var(--muted-foreground);
+  --empty-state-actions-gap:      var(--space-3);
+}

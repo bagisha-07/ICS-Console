@@ -1,0 +1,247 @@
+/* ==========================================================================
+   LAYER 2 — SEMANTIC TOKENS
+   Purpose-driven aliases of primitives. Variable names match shadcn/ui
+   exactly (--background, --primary, --ring, ...) so every shadcn component
+   works without modification. Theme switching (light/dark) happens here only.
+   Requires: primitives.css
+   ========================================================================== */
+
+/* ---------- Light theme (default) ---------- */
+:root {
+  /* shadcn/ui core */
+  --radius: var(--radius-8);
+  --radius-round: var(--radius-full);
+  --radius-control: var(--radius-4); /* small controls: checkbox, menu item */
+  --radius-pill: var(--radius-6);    /* badges, tooltips, skeleton */
+
+  --background:            var(--color-neutral-0);
+  --foreground:            var(--color-neutral-950);
+
+  --card:                  var(--color-neutral-0);
+  --card-foreground:       var(--color-neutral-950);
+
+  --popover:               var(--color-neutral-0);
+  --popover-foreground:    var(--color-neutral-950);
+
+  --primary:               var(--color-brand-600);
+  --primary-foreground:    var(--color-neutral-0);
+
+  --secondary:             var(--color-neutral-100);
+  --secondary-foreground:  var(--color-neutral-900);
+
+  --muted:                 var(--color-neutral-100);
+  --muted-foreground:      var(--color-neutral-500);
+
+  --accent:                var(--color-brand-50);
+  --accent-foreground:     var(--color-brand-900);
+
+  --destructive:           var(--color-red-600);
+  --destructive-foreground: var(--color-neutral-0);
+
+  --border:                var(--color-neutral-200);
+  --input:                 var(--color-neutral-200);
+  --ring:                  var(--color-brand-500);
+
+  --chart-1: var(--color-brand-500);
+  --chart-2: var(--color-teal-500);
+  --chart-3: var(--color-orange-500);
+  --chart-4: var(--color-violet-500);
+  --chart-5: var(--color-pink-500);
+
+  --sidebar:                    var(--color-neutral-50);
+  --sidebar-foreground:         var(--color-neutral-950);
+  --sidebar-primary:            var(--color-brand-600);
+  --sidebar-primary-foreground: var(--color-neutral-0);
+  --sidebar-accent:             var(--color-neutral-100);
+  --sidebar-accent-foreground:  var(--color-neutral-900);
+  --sidebar-border:             var(--color-neutral-200);
+  --sidebar-ring:               var(--color-brand-500);
+
+  /* Extended status colors (not in stock shadcn) */
+  --success:            var(--color-green-600);
+  --success-foreground: var(--color-neutral-0);
+  --success-subtle:     var(--color-green-50);
+  --success-text:       var(--color-green-700); /* text on --success-subtle */
+  --warning:            var(--color-amber-500);
+  --warning-foreground: var(--color-neutral-950);
+  --warning-subtle:     var(--color-amber-50);
+  --warning-text:       var(--color-amber-700); /* text on --warning-subtle */
+  --info:               var(--color-blue-600);
+  --info-foreground:    var(--color-neutral-0);
+  --info-subtle:        var(--color-blue-50);
+  --destructive-subtle: var(--color-red-50);
+
+  /* Interaction states */
+  --primary-hover:     var(--color-brand-700);
+  --secondary-hover:   var(--color-neutral-200);
+  --destructive-hover: var(--color-red-700);
+  --overlay:           oklch(0 0 0 / var(--alpha-50));
+  --disabled-opacity:  var(--alpha-50);
+
+  /* Typography roles */
+  --font-sans:          var(--font-family-sans);
+  --font-mono:          var(--font-family-mono);
+  --text-body:          var(--font-size-sm);
+  --text-body-lg:       var(--font-size-base);
+  --text-caption:       var(--font-size-xs);
+  --text-heading-sm:    var(--font-size-lg);
+  --text-heading-md:    var(--font-size-2xl);
+  --text-heading-lg:    var(--font-size-3xl);
+  --text-display:       var(--font-size-5xl);
+  --leading-body:       var(--line-height-normal);
+  --leading-heading:    var(--line-height-tight);
+  --weight-body:        var(--font-weight-regular);
+  --weight-label:       var(--font-weight-medium);
+  --weight-heading:     var(--font-weight-semibold);
+
+  /* Layout & spacing roles */
+  --spacing-inline-xs:  var(--space-1);
+  --spacing-inline-sm:  var(--space-2);
+  --spacing-inline-md:  var(--space-3);
+  --spacing-inline-lg:  var(--space-4);
+  --spacing-stack-xs:   var(--space-1);
+  --spacing-stack-sm:   var(--space-2);
+  --spacing-stack-md:   var(--space-4);
+  --spacing-stack-lg:   var(--space-6);
+  --spacing-section:    var(--space-16);
+
+  /* Elevation roles */
+  --elevation-flat:     var(--shadow-none);
+  --elevation-raised:   var(--shadow-xs);
+  --elevation-floating: var(--shadow-md);
+  --elevation-overlay:  var(--shadow-lg);
+
+  /* Motion roles */
+  --motion-duration-micro:  var(--duration-fast);
+  --motion-duration-base:   var(--duration-normal);
+  --motion-duration-enter:  var(--duration-slow);
+  --motion-easing-standard: var(--ease-in-out);
+  --motion-easing-enter:    var(--ease-out);
+  --motion-easing-exit:     var(--ease-in);
+
+  /* Focus */
+  --focus-ring-width:  3px;
+  --focus-ring-color:  color-mix(in oklch, var(--ring) 50%, transparent);
+}
+
+/* ---------- Dark theme ---------- */
+.dark,
+[data-theme="dark"] {
+  --background:            var(--color-neutral-950);
+  --foreground:            var(--color-neutral-50);
+
+  --card:                  var(--color-neutral-900);
+  --card-foreground:       var(--color-neutral-50);
+
+  --popover:               var(--color-neutral-900);
+  --popover-foreground:    var(--color-neutral-50);
+
+  --primary:               var(--color-brand-500);
+  --primary-foreground:    var(--color-neutral-0);
+
+  --secondary:             var(--color-neutral-800);
+  --secondary-foreground:  var(--color-neutral-50);
+
+  --muted:                 var(--color-neutral-800);
+  --muted-foreground:      var(--color-neutral-400);
+
+  --accent:                var(--color-brand-950);
+  --accent-foreground:     var(--color-brand-100);
+
+  --destructive:           var(--color-red-500);
+  --destructive-foreground: var(--color-neutral-0);
+
+  --border:                oklch(1 0 0 / var(--alpha-10));
+  --input:                 oklch(1 0 0 / var(--alpha-15));
+  --ring:                  var(--color-brand-400);
+
+  --chart-1: var(--color-brand-400);
+  --chart-2: var(--color-teal-500);
+  --chart-3: var(--color-orange-500);
+  --chart-4: var(--color-violet-500);
+  --chart-5: var(--color-pink-500);
+
+  --sidebar:                    var(--color-neutral-900);
+  --sidebar-foreground:         var(--color-neutral-50);
+  --sidebar-primary:            var(--color-brand-500);
+  --sidebar-primary-foreground: var(--color-neutral-0);
+  --sidebar-accent:             var(--color-neutral-800);
+  --sidebar-accent-foreground:  var(--color-neutral-50);
+  --sidebar-border:             oklch(1 0 0 / var(--alpha-10));
+  --sidebar-ring:               var(--color-brand-400);
+
+  --success:            var(--color-green-500);
+  --success-foreground: var(--color-neutral-950);
+  --success-subtle:     var(--color-green-950);
+  --success-text:       var(--color-green-300);
+  --warning:            var(--color-amber-400);
+  --warning-foreground: var(--color-neutral-950);
+  --warning-subtle:     var(--color-amber-950);
+  --warning-text:       var(--color-amber-300);
+  --info:               var(--color-blue-500);
+  --info-foreground:    var(--color-neutral-0);
+  --info-subtle:        var(--color-blue-950);
+  --destructive-subtle: var(--color-red-950);
+
+  --primary-hover:     var(--color-brand-400);
+  --secondary-hover:   var(--color-neutral-700);
+  --destructive-hover: var(--color-red-400);
+  --overlay:           oklch(0 0 0 / var(--alpha-80));
+  --focus-ring-color:  color-mix(in oklch, var(--ring) 50%, transparent); /* re-declared: var() resolves where declared */
+
+  --elevation-raised:   var(--shadow-none);
+  --elevation-floating: var(--shadow-lg);
+  --elevation-overlay:  var(--shadow-xl);
+}
+
+/* ---------- Tailwind v4 bridge (shadcn/ui default setup) ----------
+   Exposes semantic tokens as Tailwind utilities: bg-primary, text-muted-foreground,
+   border-border, rounded-lg, etc. Ignored by browsers when not using Tailwind. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: var(--font-family-sans);
+  --font-mono: var(--font-family-mono);
+}
